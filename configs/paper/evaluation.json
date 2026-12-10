@@ -1,0 +1,7 @@
+{
+  "runs_dir": "models/final_0.5b",
+  "base_model": "Qwen/Qwen2.5-0.5B",
+  "data_dir": "data",
+  "output_dir": "outputs/evaluation",
+  "seed": 0
+}

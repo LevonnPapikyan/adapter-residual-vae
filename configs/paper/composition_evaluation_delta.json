@@ -1,0 +1,7 @@
+{
+  "run_dir": "outputs/composition/seed_0/delta",
+  "output_dir": "outputs/composition/seed_0/delta/evaluation",
+  "seed": 0,
+  "texts_per_cell": 50,
+  "generation_max_new_tokens": 96
+}
