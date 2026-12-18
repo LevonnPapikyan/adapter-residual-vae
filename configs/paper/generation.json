@@ -1,0 +1,7 @@
+{
+  "runs_dir": "models/seeds/seed_1",
+  "data_dir": "data",
+  "output_dir": "outputs/generation/seed_1",
+  "seed": 1,
+  "per_topic": 10
+}

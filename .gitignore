@@ -1,0 +1,16 @@
+# Data and trained weights are not tracked (see data/README.md and models/README.md)
+data/*
+!data/README.md
+models/*
+!models/README.md
+outputs/
+*.pt
+*.joblib
+
+# Python and system files
+__pycache__/
+.venv/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+._*
